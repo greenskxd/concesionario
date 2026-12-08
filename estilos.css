@@ -1,0 +1,117 @@
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url("../img/concesionario.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* CABECERA */
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 24px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+nav {
+    background-color: #333;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    padding: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ccc;
+}
+
+/* CONTENEDOR DE COCHES */
+main {
+    padding: 35px 30px 100px;
+}
+
+.coches {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px 6%;
+    justify-items: center;
+}
+
+/* TARJETAS */
+.coche {
+    background-color: white;
+    width: 250px;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.coche img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.coche h2 {
+    font-size: 20px;
+    margin-top: 15px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ADAPTACIÓN A PANTALLAS PEQUEÑAS */
+@media (max-width: 900px) {
+    .coches {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .coches {
+        grid-template-columns: 1fr;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
